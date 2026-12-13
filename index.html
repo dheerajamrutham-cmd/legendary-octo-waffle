@@ -86,6 +86,50 @@
         </div>
       </div>
 
+      <div class="magnet" aria-label="Interact with the Void" role="region">
+        <div class="wrap section magnet-grid">
+          <div class="wall">
+            <p class="eyebrow">Interactive &middot; Say something, or nothing</p>
+            <h2 id="wall-heading" class="section-title">Post to the Void</h2>
+            <form id="void-form" class="void-form" novalidate>
+              <label for="void-text">Drop a thought, an excuse, or nothing</label>
+              <textarea id="void-text" name="thought" rows="3" maxlength="200" aria-describedby="void-count" autocomplete="off"></textarea>
+              <p id="void-count" class="counter"><span aria-hidden="true" id="void-count-visible">0 / 200</span><span class="sr-only" id="void-count-sr">0 of 200 characters used</span></p>
+              <p id="void-error" class="field-error" hidden>Type something first, or choose Post Nothing.</p>
+              <label for="void-name">Name <span class="optional">(optional &mdash; defaults to Nobody)</span></label>
+              <input type="text" id="void-name" name="name" maxlength="40" autocomplete="nickname">
+              <div class="button-row composer-actions">
+                <button type="submit" class="btn btn-dark">Post to the Void</button>
+                <button type="button" id="post-nothing" class="btn btn-outline">Post Nothing</button>
+              </div>
+            </form>
+            <p class="privacy-note">Stored only in your browser &mdash; we still collect zero data.</p>
+            <div id="wall-status" class="sr-only" role="status" aria-live="polite"></div>
+
+            <h3 id="feed-heading" class="feed-title">Live Void Feed <span class="feed-sub">Newest first</span></h3>
+            <ol id="void-feed" class="feed" aria-labelledby="feed-heading"></ol>
+          </div>
+
+          <div class="timer dark" role="region" aria-labelledby="timer-heading">
+            <p class="eyebrow">Inertia Magnet</p>
+            <h2 id="timer-heading" class="timer-title">Do Nothing Timer</h2>
+            <p class="timer-display"><span class="sr-only">Time spent doing nothing: </span><span id="timer-time">00:00</span></p>
+            <p id="timer-rank" class="timer-rank">Ready to do nothing</p>
+            <div class="button-row">
+              <button type="button" id="timer-toggle" class="btn btn-light">Start Doing Nothing</button>
+              <button type="button" id="timer-reset" class="btn btn-outline-light">Reset</button>
+            </div>
+            <p class="timer-best">Longest Inertia: <span id="timer-best">00:00</span></p>
+            <ol class="timer-ranks" aria-label="Ranks">
+              <li><span>10s</span> Outperformed 1 standup meeting</li>
+              <li><span>30s</span> Senior Space Occupier</li>
+              <li><span>60s</span> Certified Void Master</li>
+            </ol>
+            <div id="timer-status" class="sr-only" role="status" aria-live="polite"></div>
+          </div>
+        </div>
+      </div>
+
       <div class="wrap section">
         <h2 class="section-title">Our Core Metrics</h2>
         <dl class="metrics">
@@ -554,6 +598,16 @@
         <h2>Accessibility Changelog</h2>
         <p>Every barrier found while testing with VoiceOver and Voice Control gets logged here, newest first.</p>
         <div class="changelog">
+          <h3>v1.3 &mdash; The Void Magnet (Home)</h3>
+          <p class="changelog-date">13 December 2026</p>
+          <ul>
+            <li><strong>Post to the Void:</strong> a composer with visible labels, a character counter that speaks only near the limit, and an inline error linked to the field when you post an empty thought.</li>
+            <li><strong>Post Nothing:</strong> one button, one deadpan post, announced politely.</li>
+            <li><strong>Live Void Feed:</strong> an ordered list, newest first. &ldquo;Nod in Silence&rdquo; is a toggle button with a pressed state and a count; &ldquo;Copy Post&rdquo; announces the result; each button names the post it acts on.</li>
+            <li><strong>Focus-safe Dissolve:</strong> removing your post moves focus to the next post, or back to the composer.</li>
+            <li><strong>Zero data:</strong> posts and nods are stored only in your own browser.</li>
+            <li><strong>Do Nothing Timer:</strong> the ticking clock is silent. Only start, pause, reset and milestones (10, 30 and 60 seconds) are announced. Your Longest Inertia is remembered on this device.</li>
+          </ul>
           <h3>v1.2 &mdash; Brand, Art &amp; Lived Experience</h3>
           <p class="changelog-date">12 December 2026</p>
           <ul>

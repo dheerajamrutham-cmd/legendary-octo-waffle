@@ -621,3 +621,53 @@ html.theme-dark .lab { border-block: 1px solid #fff; }
   .header-row { flex-wrap: wrap; }
   .site-nav { order: 3; }
 }
+
+
+/* =================== v1.3 The Void Magnet =================== */
+.btn-outline { background: var(--w); color: var(--k); border-color: var(--k); }
+.btn-outline:hover { background: var(--k); color: var(--w); }
+.magnet { border-bottom: 1px solid var(--k); }
+.magnet-grid { display: grid; gap: 3rem; align-items: start; }
+@media (min-width: 64rem) { .magnet-grid { grid-template-columns: 1.55fr 1fr; gap: 4rem; } }
+.wall .section-title, .timer-title { margin-top: 0; }
+.void-form label { display: block; font-family: var(--mono); font-weight: 700; font-size: 0.9375rem; letter-spacing: 0.08em; text-transform: uppercase; margin: 1rem 0 0.4rem; }
+.void-form label:first-child { margin-top: 0; }
+.void-form .optional { font-family: var(--sans); font-weight: 400; text-transform: none; letter-spacing: 0; }
+.void-form textarea { min-height: 6.5rem; font-family: var(--serif); font-size: 1.375rem; line-height: 1.45; }
+.void-form textarea, .void-form input { border-width: 2px; }
+.void-form [aria-invalid="true"] { border-width: 4px; }
+.counter { margin-top: 0.4rem; text-align: right; font-family: var(--mono); font-size: 0.875rem; font-weight: 700; letter-spacing: 0.06em; font-variant-numeric: tabular-nums; }
+.counter.near { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 0.25em; }
+.composer-actions { margin-top: 1.25rem; }
+.privacy-note { margin-top: 1rem; font-size: 0.9375rem; color: var(--muted); }
+.privacy-note::before { content: "◌ " / ""; }
+.feed-title { font-family: var(--serif); font-weight: 400; font-size: 1.75rem; margin: 2.75rem 0 1rem; display: flex; flex-wrap: wrap; align-items: baseline; gap: 0.5rem 1rem; }
+.feed-sub { font-family: var(--mono); font-size: 0.875rem; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: var(--muted); }
+.feed { border-top: 3px solid var(--k); }
+.post { padding: 1.25rem 0; border-bottom: 1px solid var(--k); }
+.post:focus { outline: 3px solid var(--focus); outline-offset: 3px; }
+.post.is-new { animation: none; }
+.post-meta { display: flex; flex-wrap: wrap; align-items: center; gap: 0.35rem 0.75rem; font-family: var(--mono); font-size: 0.875rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; }
+.post-time { color: var(--muted); font-weight: 400; }
+.badge { display: inline-block; padding: 0.05rem 0.5rem; background: var(--k); color: var(--w); letter-spacing: 0.12em; }
+.post-text { margin: 0.5rem 0 0.9rem; font-family: var(--serif); font-size: 1.375rem; line-height: 1.4; overflow-wrap: anywhere; }
+.post-actions { display: flex; flex-wrap: wrap; gap: 0.5rem; }
+.post-actions .chip { min-height: 2.75rem; }
+.react[aria-pressed="true"]::before { content: "✓ " / ""; }
+
+/* Timer */
+.timer { padding: clamp(1.5rem, 4vw, 2.5rem); border: 1px solid var(--k); }
+@media (min-width: 64rem) { .timer { position: sticky; top: 9rem; } }
+.timer-title { font-family: var(--serif); font-weight: 400; font-size: clamp(1.75rem, 4vw, 2.25rem); line-height: 1.15; margin-bottom: 0.5rem; }
+.timer-display { font-family: var(--serif); font-size: clamp(4.5rem, 16vw, 8.5rem); line-height: 1; letter-spacing: -0.03em; font-variant-numeric: tabular-nums lining-nums; margin: 1rem 0 0.75rem; }
+.timer-rank { font-family: var(--serif); font-style: italic; font-size: 1.375rem; line-height: 1.35; min-height: 2.8em; margin-bottom: 1.25rem; }
+.timer-best { margin-top: 1.25rem; font-family: var(--mono); font-weight: 700; font-size: 0.9375rem; letter-spacing: 0.06em; font-variant-numeric: tabular-nums; }
+.timer-ranks { margin-top: 1.25rem; border-top: 1px solid var(--w); }
+.timer-ranks li { padding: 0.6rem 0; border-bottom: 1px solid var(--w); font-size: 0.9375rem; }
+.timer-ranks li span { display: inline-block; min-width: 3.25rem; font-family: var(--mono); font-weight: 700; }
+.timer-ranks li.reached { font-weight: 700; }
+.timer-ranks li.reached span::after { content: " ✓" / ""; }
+.timer .btn-light:focus-visible, .timer .btn-outline-light:focus-visible { outline-color: var(--w); }
+html.theme-dark .timer { border-color: #fff; }
+
+.magnet-grid > * { min-width: 0; }
